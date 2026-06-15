@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /wp-admin/admin-ajax.php
+Disallow: /wp-admin/
+
+Sitemap: https://incentsoft.com/sitemap.xml
+Sitemap: https://incentsoft.com/sitemap.rss
+

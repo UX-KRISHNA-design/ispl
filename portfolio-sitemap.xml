@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This sitemap was dynamically generated on June 15, 2026 at 5:06 pm by All in One SEO - the original SEO plugin for WordPress. -->
+
+<?xml-stylesheet type="text/xsl" href="/main-sitemap.xsl"?>
+<urlset
+	xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+	xmlns:xhtml="http://www.w3.org/1999/xhtml"
+	xmlns:image="https://www.google.com/schemas/sitemap-image/1.1"
+>
+	<url>
+		<loc><![CDATA[/portfolio/user-interface-design/]]></loc>
+		<lastmod><![CDATA[2022-01-13T11:24:44+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc><![CDATA[http://3.6.41.60/wp-content/uploads/2022/01/portfolio6.jpg]]></image:loc>
+			<image:title><![CDATA[portfolio6]]></image:title>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/portfolio/branding-corporate-identity/]]></loc>
+		<lastmod><![CDATA[2022-01-13T12:17:44+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc><![CDATA[http://3.6.41.60/wp-content/uploads/2022/01/portfolio4-1.jpg]]></image:loc>
+			<image:title><![CDATA[portfolio4]]></image:title>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/portfolio/website-design-project/]]></loc>
+		<lastmod><![CDATA[2022-01-13T12:22:14+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc><![CDATA[http://3.6.41.60/wp-content/uploads/2022/01/portfolio5.jpg]]></image:loc>
+			<image:title><![CDATA[portfolio5]]></image:title>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/portfolio/information-architencure/]]></loc>
+		<lastmod><![CDATA[2022-01-13T12:25:43+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc><![CDATA[http://3.6.41.60/wp-content/uploads/2022/01/portfolio3.jpg]]></image:loc>
+			<image:title><![CDATA[portfolio3]]></image:title>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/portfolio/leafery-branding/]]></loc>
+		<lastmod><![CDATA[2022-01-13T12:27:23+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc><![CDATA[http://3.6.41.60/wp-content/uploads/2022/01/portfolio2-1.jpg]]></image:loc>
+			<image:title><![CDATA[portfolio2]]></image:title>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/portfolio/website-design-project-2/]]></loc>
+		<lastmod><![CDATA[2022-01-13T12:37:05+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc><![CDATA[http://3.6.41.60/wp-content/uploads/2022/01/portfolio1.jpg]]></image:loc>
+			<image:title><![CDATA[portfolio1]]></image:title>
+		</image:image>
+	</url>
+</urlset>
